@@ -1,0 +1,2538 @@
+{
+  "checkedAt": "2026-12-03T13:55:57Z",
+  "releasedByThisProject": {
+    "firefox": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+    "thunderbird": "1:160.0-1k3.1"
+  },
+  "mozillaProductDetails": {
+    "source": "https://product-details.mozilla.org/1.0/firefox_versions.json and https://product-details.mozilla.org/1.0/thunderbird_versions.json",
+    "firefox": {
+      "LATEST_FIREFOX_VERSION": "161.0.1",
+      "FIREFOX_ESR": "153.8.0esr",
+      "LAST_RELEASE_DATE": "2026-11-24",
+      "NEXT_RELEASE_DATE": "2026-12-04"
+    },
+    "thunderbird": {
+      "LATEST_THUNDERBIRD_VERSION": "161.0",
+      "THUNDERBIRD_ESR": "153.8.0esr"
+    }
+  },
+  "ubuntuPrimaryArchiveResolute": {
+    "firefox": [
+      {
+        "version": "1:1snap1-0ubuntu7",
+        "series": "resolute",
+        "pocket": "Release",
+        "status": "Superseded",
+        "published": "2025-10-09T15:05:22"
+      },
+      {
+        "version": "1:1snap1-0ubuntu8",
+        "series": "resolute",
+        "pocket": "Proposed",
+        "status": "Deleted",
+        "published": "2026-02-03T22:41:27"
+      },
+      {
+        "version": "1:1snap1-0ubuntu8",
+        "series": "resolute",
+        "pocket": "Release",
+        "status": "Published",
+        "published": "2026-02-05T10:30:26"
+      },
+      {
+        "version": "1:1snap1-0ubuntu9.1",
+        "series": "resolute",
+        "pocket": "Proposed",
+        "status": "Deleted",
+        "published": "2026-08-26T15:54:10"
+      },
+      {
+        "version": "1:1snap1-0ubuntu9.1",
+        "series": "resolute",
+        "pocket": "Updates",
+        "status": "Published",
+        "published": "2026-09-10T14:51:16"
+      }
+    ],
+    "thunderbird": [
+      {
+        "version": "2:1snap1-0ubuntu3",
+        "series": "resolute",
+        "pocket": "Release",
+        "status": "Superseded",
+        "published": "2025-10-09T15:05:22"
+      },
+      {
+        "version": "2:1snap1-0ubuntu4",
+        "series": "resolute",
+        "pocket": "Proposed",
+        "status": "Deleted",
+        "published": "2026-02-02T22:39:42"
+      },
+      {
+        "version": "2:1snap1-0ubuntu4",
+        "series": "resolute",
+        "pocket": "Release",
+        "status": "Superseded",
+        "published": "2026-02-04T23:07:06"
+      },
+      {
+        "version": "2:1snap1-0ubuntu5",
+        "series": "resolute",
+        "pocket": "Proposed",
+        "status": "Deleted",
+        "published": "2026-03-23T13:46:44"
+      },
+      {
+        "version": "2:1snap1-0ubuntu5",
+        "series": "resolute",
+        "pocket": "Release",
+        "status": "Published",
+        "published": "2026-03-24T18:45:02"
+      }
+    ]
+  },
+  "mozillateamPpaResolute": {
+    "firefox": [
+      {
+        "version": "145.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2025-11-20T21:25:35"
+      },
+      {
+        "version": "145.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-11-20T21:25:35"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "145.0.2+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-11-25T08:51:56"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-12-09T15:08:49"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "146.0.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Deleted",
+        "published": "2025-12-20T08:57:54"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "147.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-01-16T18:32:58"
+      },
+      {
+        "version": "147.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-01-16T18:32:58"
+      },
+      {
+        "version": "147.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-01-16T18:32:58"
+      },
+      {
+        "version": "147.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-16T18:32:58"
+      },
+      {
+        "version": "147.0.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-01-16T18:32:58"
+      },
+      {
+        "version": "147.0.2+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "147.0.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "147.0.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "147.0.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "147.0.2+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "147.0.3+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-02-04T13:37:15"
+      },
+      {
+        "version": "147.0.3+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-04T13:37:15"
+      },
+      {
+        "version": "147.0.3+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-02-04T13:37:15"
+      },
+      {
+        "version": "147.0.3+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-02-04T13:37:15"
+      },
+      {
+        "version": "147.0.3+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-02-04T13:37:15"
+      },
+      {
+        "version": "147.0.4+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-02-16T07:52:34"
+      },
+      {
+        "version": "147.0.4+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-16T07:52:34"
+      },
+      {
+        "version": "147.0.4+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-02-16T07:52:34"
+      },
+      {
+        "version": "147.0.4+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-02-16T07:52:34"
+      },
+      {
+        "version": "147.0.4+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Published",
+        "published": "2026-02-16T07:52:34"
+      },
+      {
+        "version": "148.0+build1-0ubuntu0.26.04.1~mt2",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-02-26T11:53:15"
+      },
+      {
+        "version": "148.0+build1-0ubuntu0.25.10.1~mt2",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-26T11:53:15"
+      },
+      {
+        "version": "148.0+build1-0ubuntu0.24.04.1~mt2",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-02-26T11:53:15"
+      },
+      {
+        "version": "148.0+build1-0ubuntu0.22.04.1~mt2",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-02-26T11:53:15"
+      },
+      {
+        "version": "148.0.2+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-03-10T10:00:00"
+      },
+      {
+        "version": "148.0.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-03-10T10:00:00"
+      },
+      {
+        "version": "148.0.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-03-10T10:00:00"
+      },
+      {
+        "version": "148.0.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-03-10T10:00:00"
+      },
+      {
+        "version": "149.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-03-26T19:03:06"
+      },
+      {
+        "version": "149.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-03-26T19:03:06"
+      },
+      {
+        "version": "149.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-03-26T19:03:06"
+      },
+      {
+        "version": "149.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-03-26T20:42:05"
+      },
+      {
+        "version": "149.0.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-08T10:29:05"
+      },
+      {
+        "version": "149.0.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2026-04-08T10:29:05"
+      },
+      {
+        "version": "149.0.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-08T10:29:05"
+      },
+      {
+        "version": "150.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "150.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "150.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "150.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "150.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-04-29T11:53:19"
+      },
+      {
+        "version": "150.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-29T11:53:19"
+      },
+      {
+        "version": "150.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-04-29T11:53:19"
+      },
+      {
+        "version": "150.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-29T11:53:19"
+      },
+      {
+        "version": "150.0.2+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-05-10T13:33:56"
+      },
+      {
+        "version": "150.0.2+build2-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-10T13:33:56"
+      },
+      {
+        "version": "150.0.2+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-10T13:33:56"
+      },
+      {
+        "version": "150.0.2+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-05-10T13:33:56"
+      },
+      {
+        "version": "150.0.3+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-05-14T08:18:12"
+      },
+      {
+        "version": "150.0.3+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-14T08:18:12"
+      },
+      {
+        "version": "150.0.3+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-14T08:18:12"
+      },
+      {
+        "version": "150.0.3+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Deleted",
+        "published": "2026-05-14T08:18:12"
+      },
+      {
+        "version": "151.0+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "151.0+build2-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "151.0+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "151.0+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "151.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-05-21T19:33:57"
+      },
+      {
+        "version": "151.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-21T19:33:57"
+      },
+      {
+        "version": "151.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-21T19:33:57"
+      },
+      {
+        "version": "151.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-05-21T19:33:57"
+      },
+      {
+        "version": "151.0.2+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-05-28T08:43:26"
+      },
+      {
+        "version": "151.0.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-28T08:43:26"
+      },
+      {
+        "version": "151.0.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-28T08:43:26"
+      },
+      {
+        "version": "151.0.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-05-28T08:43:26"
+      },
+      {
+        "version": "151.0.3+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-02T14:58:24"
+      },
+      {
+        "version": "151.0.3+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-06-02T14:58:24"
+      },
+      {
+        "version": "151.0.3+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-02T14:58:24"
+      },
+      {
+        "version": "151.0.3+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-06-02T14:58:24"
+      },
+      {
+        "version": "151.0.4+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "2026-06-10T13:42:19"
+      },
+      {
+        "version": "151.0.4+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Deleted",
+        "published": "2026-06-10T13:42:19"
+      },
+      {
+        "version": "151.0.4+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-10T13:42:19"
+      },
+      {
+        "version": "151.0.4+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Deleted",
+        "published": "2026-06-10T13:42:19"
+      },
+      {
+        "version": "152.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "152.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "152.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "152.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "152.0.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-06-20T13:25:13"
+      },
+      {
+        "version": "152.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-20T13:25:13"
+      },
+      {
+        "version": "152.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-06-20T13:25:13"
+      },
+      {
+        "version": "152.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-06-20T14:01:00"
+      },
+      {
+        "version": "152.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-20T14:01:00"
+      },
+      {
+        "version": "152.0.3+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Deleted",
+        "published": "2026-06-25T06:35:53"
+      },
+      {
+        "version": "152.0.3+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-25T06:35:53"
+      },
+      {
+        "version": "152.0.3+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-06-25T06:35:53"
+      },
+      {
+        "version": "152.0.3+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-25T06:35:53"
+      },
+      {
+        "version": "152.0.3+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-06-25T06:35:53"
+      },
+      {
+        "version": "152.0.4+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-07-01T13:18:14"
+      },
+      {
+        "version": "152.0.4+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-07-01T13:18:14"
+      },
+      {
+        "version": "152.0.4+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Deleted",
+        "published": "2026-07-01T13:18:14"
+      },
+      {
+        "version": "152.0.4+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-01T13:18:14"
+      },
+      {
+        "version": "152.0.4+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-01T13:18:14"
+      },
+      {
+        "version": "152.0.5+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-07-07T10:50:19"
+      },
+      {
+        "version": "152.0.5+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "2026-07-07T10:50:19"
+      },
+      {
+        "version": "152.0.5+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Deleted",
+        "published": "2026-07-07T10:50:19"
+      },
+      {
+        "version": "152.0.5+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2026-07-07T10:50:19"
+      },
+      {
+        "version": "152.0.5+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-07T10:50:19"
+      },
+      {
+        "version": "152.0.6+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-07-14T15:36:40"
+      },
+      {
+        "version": "152.0.6+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-07-14T15:36:40"
+      },
+      {
+        "version": "152.0.6+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-14T15:36:40"
+      },
+      {
+        "version": "152.0.6+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-14T15:36:40"
+      },
+      {
+        "version": "153.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-07-22T13:07:51"
+      },
+      {
+        "version": "153.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-07-22T13:07:51"
+      },
+      {
+        "version": "153.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-22T13:07:51"
+      },
+      {
+        "version": "153.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-22T13:07:51"
+      },
+      {
+        "version": "153.0.1+build2-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "153.0.1+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "153.0.1+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "153.0.1+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "153.0.3+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-08-04T15:45:16"
+      },
+      {
+        "version": "153.0.3+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-08-04T15:45:16"
+      },
+      {
+        "version": "153.0.3+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-08-04T15:45:16"
+      },
+      {
+        "version": "153.0.3+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-08-04T15:45:16"
+      },
+      {
+        "version": "153.0.4+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-08-14T05:24:20"
+      },
+      {
+        "version": "153.0.4+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-08-14T05:24:20"
+      },
+      {
+        "version": "153.0.4+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-08-14T05:24:20"
+      },
+      {
+        "version": "153.0.4+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-08-14T05:24:20"
+      },
+      {
+        "version": "154.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-08-19T22:12:34"
+      },
+      {
+        "version": "154.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-08-19T22:12:34"
+      },
+      {
+        "version": "154.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-08-19T22:12:34"
+      },
+      {
+        "version": "154.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-08-19T22:12:34"
+      },
+      {
+        "version": "154.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-08-25T15:07:50"
+      },
+      {
+        "version": "154.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-08-25T15:07:50"
+      },
+      {
+        "version": "154.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-08-25T15:07:50"
+      },
+      {
+        "version": "154.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-08-25T15:42:15"
+      },
+      {
+        "version": "155.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-09-01T20:12:18"
+      },
+      {
+        "version": "155.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-09-01T20:12:18"
+      },
+      {
+        "version": "155.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-01T20:12:18"
+      },
+      {
+        "version": "155.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-01T20:12:18"
+      },
+      {
+        "version": "155.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-09-08T06:03:15"
+      },
+      {
+        "version": "155.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-09-08T06:03:15"
+      },
+      {
+        "version": "155.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-08T06:03:15"
+      },
+      {
+        "version": "155.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-08T06:03:15"
+      },
+      {
+        "version": "156.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-09-16T07:24:00"
+      },
+      {
+        "version": "156.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-09-16T07:24:00"
+      },
+      {
+        "version": "156.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-16T07:24:00"
+      },
+      {
+        "version": "156.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-16T07:24:00"
+      },
+      {
+        "version": "157.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-09-28T10:29:17"
+      },
+      {
+        "version": "157.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-09-28T10:29:17"
+      },
+      {
+        "version": "157.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-28T10:29:17"
+      },
+      {
+        "version": "157.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-28T10:29:17"
+      },
+      {
+        "version": "158.0+build2-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-10-14T14:04:16"
+      },
+      {
+        "version": "158.0+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-10-14T14:04:16"
+      },
+      {
+        "version": "158.0+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-10-14T14:04:16"
+      },
+      {
+        "version": "158.0+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-10-14T14:04:16"
+      },
+      {
+        "version": "158.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-10-20T13:56:15"
+      },
+      {
+        "version": "158.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-10-20T13:56:15"
+      },
+      {
+        "version": "158.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-10-20T13:56:15"
+      },
+      {
+        "version": "158.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-10-20T15:35:55"
+      },
+      {
+        "version": "159.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-10-26T10:52:02"
+      },
+      {
+        "version": "159.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-10-26T10:52:02"
+      },
+      {
+        "version": "159.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-10-26T10:52:02"
+      },
+      {
+        "version": "159.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-10-26T10:52:02"
+      },
+      {
+        "version": "159.0.1+build1-0ubuntu0.27.04.1~mt1",
+        "series": "tenacious",
+        "status": "Superseded",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "159.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "159.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "159.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "159.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "160.0+build1-0ubuntu0.27.04.1~mt1",
+        "series": "tenacious",
+        "status": "Superseded",
+        "published": "2026-11-07T10:04:03"
+      },
+      {
+        "version": "160.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-11-07T10:04:03"
+      },
+      {
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-11-07T10:04:03"
+      },
+      {
+        "version": "160.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-11-07T10:04:03"
+      },
+      {
+        "version": "160.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-11-07T10:04:03"
+      },
+      {
+        "version": "160.0.1+build1-0ubuntu0.27.04.1~mt1",
+        "series": "tenacious",
+        "status": "Superseded",
+        "published": "2026-11-16T22:17:21"
+      },
+      {
+        "version": "160.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-11-16T22:17:21"
+      },
+      {
+        "version": "160.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-11-16T22:17:21"
+      },
+      {
+        "version": "160.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-11-16T22:17:21"
+      },
+      {
+        "version": "160.0.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Published",
+        "published": "2026-11-16T22:17:21"
+      },
+      {
+        "version": "161.0+build1-0ubuntu0.27.04.1~mt1",
+        "series": "tenacious",
+        "status": "Superseded",
+        "published": "2026-11-22T18:27:31"
+      },
+      {
+        "version": "161.0+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Superseded",
+        "published": "2026-11-22T18:27:31"
+      },
+      {
+        "version": "161.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-11-22T18:27:31"
+      },
+      {
+        "version": "161.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-11-22T18:27:31"
+      },
+      {
+        "version": "161.0.1+build1-0ubuntu0.27.04.1~mt1",
+        "series": "tenacious",
+        "status": "Published",
+        "published": "2026-12-01T12:13:04"
+      },
+      {
+        "version": "161.0.1+build1-0ubuntu0.26.10.1~mt1",
+        "series": "stonking",
+        "status": "Published",
+        "published": "2026-12-01T12:13:04"
+      },
+      {
+        "version": "161.0.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Published",
+        "published": "2026-12-01T12:13:04"
+      },
+      {
+        "version": "161.0.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Published",
+        "published": "2026-12-01T12:13:04"
+      }
+    ],
+    "thunderbird": [
+      {
+        "version": "1:128.4.3+build1-0ubuntu0.25.04.1~mt2",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2024-11-13T13:23:53"
+      },
+      {
+        "version": "1:128.4.3+build1-0ubuntu0.24.10.1~mt2",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2024-11-13T13:23:53"
+      },
+      {
+        "version": "1:128.4.3+build1-0ubuntu0.24.04.1~mt2",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2024-11-13T13:23:53"
+      },
+      {
+        "version": "1:128.4.4+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2024-11-20T08:20:57"
+      },
+      {
+        "version": "1:128.4.4+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2024-11-20T08:20:57"
+      },
+      {
+        "version": "1:128.4.4+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2024-11-20T08:20:57"
+      },
+      {
+        "version": "1:128.4.4+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2024-11-20T08:20:57"
+      },
+      {
+        "version": "1:128.4.4+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2024-11-20T08:20:57"
+      },
+      {
+        "version": "1:128.5.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2024-11-28T14:12:36"
+      },
+      {
+        "version": "1:128.5.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2024-11-28T14:12:36"
+      },
+      {
+        "version": "1:128.5.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2024-11-28T14:12:36"
+      },
+      {
+        "version": "1:128.5.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2024-11-28T14:12:36"
+      },
+      {
+        "version": "1:128.5.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2024-11-28T14:12:36"
+      },
+      {
+        "version": "1:128.5.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2024-12-09T07:32:45"
+      },
+      {
+        "version": "1:128.5.1+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2024-12-09T07:32:45"
+      },
+      {
+        "version": "1:128.5.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2024-12-09T07:32:45"
+      },
+      {
+        "version": "1:128.5.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2024-12-09T07:32:45"
+      },
+      {
+        "version": "1:128.5.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2024-12-09T07:32:45"
+      },
+      {
+        "version": "1:128.5.2+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2024-12-16T09:20:43"
+      },
+      {
+        "version": "1:128.5.2+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2024-12-16T09:20:43"
+      },
+      {
+        "version": "1:128.5.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2024-12-16T09:20:43"
+      },
+      {
+        "version": "1:128.5.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2024-12-16T09:20:43"
+      },
+      {
+        "version": "1:128.5.2+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2024-12-16T09:20:43"
+      },
+      {
+        "version": "1:128.6.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-01-09T20:09:41"
+      },
+      {
+        "version": "1:128.6.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-01-09T20:09:41"
+      },
+      {
+        "version": "1:128.6.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-01-09T20:09:41"
+      },
+      {
+        "version": "1:128.6.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-01-09T20:09:41"
+      },
+      {
+        "version": "1:128.6.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-01-09T20:09:41"
+      },
+      {
+        "version": "1:128.6.0+build3-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-01-14T06:37:19"
+      },
+      {
+        "version": "1:128.6.0+build3-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-01-14T06:37:19"
+      },
+      {
+        "version": "1:128.6.0+build3-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-01-14T06:37:19"
+      },
+      {
+        "version": "1:128.6.0+build3-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-01-14T06:37:19"
+      },
+      {
+        "version": "1:128.6.0+build3-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-01-14T06:37:19"
+      },
+      {
+        "version": "1:128.6.1+build3-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-01-28T22:51:59"
+      },
+      {
+        "version": "1:128.6.1+build3-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-01-28T22:51:59"
+      },
+      {
+        "version": "1:128.6.1+build3-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-01-28T22:51:59"
+      },
+      {
+        "version": "1:128.6.1+build3-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-01-28T22:51:59"
+      },
+      {
+        "version": "1:128.6.1+build3-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-01-28T22:51:59"
+      },
+      {
+        "version": "1:128.7.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-02-09T08:24:51"
+      },
+      {
+        "version": "1:128.7.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-02-09T08:24:51"
+      },
+      {
+        "version": "1:128.7.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-02-09T08:24:51"
+      },
+      {
+        "version": "1:128.7.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-02-09T08:24:51"
+      },
+      {
+        "version": "1:128.7.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-02-09T08:24:51"
+      },
+      {
+        "version": "1:128.7.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-02-20T09:22:23"
+      },
+      {
+        "version": "1:128.7.1+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-02-20T09:22:23"
+      },
+      {
+        "version": "1:128.7.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-02-20T09:22:23"
+      },
+      {
+        "version": "1:128.7.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-02-20T09:22:23"
+      },
+      {
+        "version": "1:128.7.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-02-20T09:22:23"
+      },
+      {
+        "version": "1:128.8.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-03-05T12:05:07"
+      },
+      {
+        "version": "1:128.8.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-03-05T12:05:07"
+      },
+      {
+        "version": "1:128.8.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-03-05T12:05:07"
+      },
+      {
+        "version": "1:128.8.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-03-05T12:05:07"
+      },
+      {
+        "version": "1:128.8.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-03-05T12:05:07"
+      },
+      {
+        "version": "1:128.8.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2025-03-19T08:09:05"
+      },
+      {
+        "version": "1:128.8.1+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Deleted",
+        "published": "2025-03-19T08:09:05"
+      },
+      {
+        "version": "1:128.8.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2025-03-19T08:09:05"
+      },
+      {
+        "version": "1:128.8.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-03-19T08:09:05"
+      },
+      {
+        "version": "1:128.8.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-03-19T08:09:05"
+      },
+      {
+        "version": "1:128.9.1+build2-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-04-11T18:03:31"
+      },
+      {
+        "version": "1:128.9.1+build2-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-04-11T18:03:31"
+      },
+      {
+        "version": "1:128.9.1+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-04-11T18:03:31"
+      },
+      {
+        "version": "1:128.9.1+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-04-11T18:03:31"
+      },
+      {
+        "version": "1:128.9.1+build2-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-04-11T18:03:31"
+      },
+      {
+        "version": "1:128.10.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-04-28T10:17:00"
+      },
+      {
+        "version": "1:128.10.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-04-28T10:17:00"
+      },
+      {
+        "version": "1:128.10.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-04-28T10:17:00"
+      },
+      {
+        "version": "1:128.10.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-04-28T10:17:00"
+      },
+      {
+        "version": "1:128.10.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-04-28T10:17:00"
+      },
+      {
+        "version": "1:128.10.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-05-16T08:39:47"
+      },
+      {
+        "version": "1:128.10.1+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-05-16T08:39:47"
+      },
+      {
+        "version": "1:128.10.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-05-16T08:39:47"
+      },
+      {
+        "version": "1:128.10.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-05-16T08:39:47"
+      },
+      {
+        "version": "1:128.10.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-05-16T08:39:47"
+      },
+      {
+        "version": "1:128.10.2+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-05-21T09:25:25"
+      },
+      {
+        "version": "1:128.10.2+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-05-21T09:25:25"
+      },
+      {
+        "version": "1:128.10.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-05-21T09:25:25"
+      },
+      {
+        "version": "1:128.10.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-05-21T09:25:25"
+      },
+      {
+        "version": "1:128.10.2+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-05-21T09:25:25"
+      },
+      {
+        "version": "1:128.11.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-05-26T11:15:08"
+      },
+      {
+        "version": "1:128.11.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-05-26T11:15:08"
+      },
+      {
+        "version": "1:128.11.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-05-26T11:15:08"
+      },
+      {
+        "version": "1:128.11.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-05-26T11:15:08"
+      },
+      {
+        "version": "1:128.11.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-05-26T11:15:08"
+      },
+      {
+        "version": "1:128.11.1+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-06-11T07:40:40"
+      },
+      {
+        "version": "1:128.11.1+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Superseded",
+        "published": "2025-06-11T07:40:40"
+      },
+      {
+        "version": "1:128.11.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-06-11T07:40:40"
+      },
+      {
+        "version": "1:128.11.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-06-11T07:40:40"
+      },
+      {
+        "version": "1:128.11.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-06-11T07:40:40"
+      },
+      {
+        "version": "1:128.12.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-07-01T18:45:35"
+      },
+      {
+        "version": "1:128.12.0+build1-0ubuntu0.24.10.1~mt1",
+        "series": "oracular",
+        "status": "Deleted",
+        "published": "2025-07-01T18:45:35"
+      },
+      {
+        "version": "1:128.12.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-07-01T18:45:35"
+      },
+      {
+        "version": "1:128.12.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-07-01T18:45:35"
+      },
+      {
+        "version": "1:128.12.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-07-01T18:45:35"
+      },
+      {
+        "version": "1:128.13.0+build3-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-07-24T13:59:03"
+      },
+      {
+        "version": "1:128.13.0+build3-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-07-24T13:59:03"
+      },
+      {
+        "version": "1:128.13.0+build3-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-07-24T13:59:03"
+      },
+      {
+        "version": "1:128.13.0+build3-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-07-24T13:59:03"
+      },
+      {
+        "version": "1:128.14.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-08-19T21:09:23"
+      },
+      {
+        "version": "1:128.14.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-08-19T21:09:23"
+      },
+      {
+        "version": "1:128.14.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-08-19T21:09:23"
+      },
+      {
+        "version": "1:128.14.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-08-19T21:09:23"
+      },
+      {
+        "version": "1:128.14.0+build2-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2025-08-20T06:31:03"
+      },
+      {
+        "version": "1:128.14.0+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2025-08-20T06:31:03"
+      },
+      {
+        "version": "1:128.14.0+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-08-20T06:31:03"
+      },
+      {
+        "version": "1:128.14.0+build2-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-08-20T06:31:03"
+      },
+      {
+        "version": "1:140.4.0+build1-0ubuntu0.25.10.1~mt3",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-10-21T12:57:03"
+      },
+      {
+        "version": "1:140.4.0+build1-0ubuntu0.25.04.1~mt3",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-10-21T12:57:03"
+      },
+      {
+        "version": "1:140.4.0+build1-0ubuntu0.24.04.1~mt3",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-10-21T12:57:03"
+      },
+      {
+        "version": "1:140.4.0+build1-0ubuntu0.22.04.1~mt3",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-10-21T12:57:03"
+      },
+      {
+        "version": "1:140.4.0+build1-0ubuntu0.20.04.1~mt3",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-10-21T19:59:20"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.5.0+build2-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-11-15T09:51:52"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.6.0+build2-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2025-12-10T16:48:47"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.25.04.1~mt1",
+        "series": "plucky",
+        "status": "Deleted",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-01-14T08:42:53"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-01-27T08:28:13"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-01-27T08:55:36"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-01-27T08:55:36"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-01-27T08:55:36"
+      },
+      {
+        "version": "1:140.7.1+build1-0ubuntu0.22.04.1~mt2",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-01-29T09:18:51"
+      },
+      {
+        "version": "1:140.7.2+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-02-16T17:12:37"
+      },
+      {
+        "version": "1:140.7.2+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-16T17:12:37"
+      },
+      {
+        "version": "1:140.7.2+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Deleted",
+        "published": "2026-02-16T17:12:37"
+      },
+      {
+        "version": "1:140.7.2+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-02-16T17:12:37"
+      },
+      {
+        "version": "1:140.7.2+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-02-16T17:12:37"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-02-26T12:35:39"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-26T12:35:39"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-02-26T12:35:39"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-26T12:35:39"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-02-26T12:35:39"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.26.04.1~mt2",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "2026-02-26T13:59:13"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.25.10.1~mt2",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-02-26T13:59:13"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.24.04.1~mt2",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-02-26T13:59:13"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.22.04.1~mt2",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-02-26T13:59:13"
+      },
+      {
+        "version": "1:140.8.0+build1-0ubuntu0.20.04.1~mt2",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-02-26T13:59:13"
+      },
+      {
+        "version": "1:140.9.0+build1-0ubuntu0.26.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-03-31T12:14:52"
+      },
+      {
+        "version": "1:140.9.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-03-31T12:14:52"
+      },
+      {
+        "version": "1:140.9.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-03-31T12:14:52"
+      },
+      {
+        "version": "1:140.9.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-03-31T12:14:52"
+      },
+      {
+        "version": "1:140.9.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-03-31T12:14:52"
+      },
+      {
+        "version": "1:140.9.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-07T08:06:28"
+      },
+      {
+        "version": "1:140.9.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-04-07T08:06:28"
+      },
+      {
+        "version": "1:140.9.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-07T08:06:28"
+      },
+      {
+        "version": "1:140.9.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-04-07T08:06:28"
+      },
+      {
+        "version": "1:140.10.0+build1-0ubuntu0.25.10.1~mt2",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "1:140.10.0+build1-0ubuntu0.24.04.1~mt2",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "1:140.10.0+build1-0ubuntu0.22.04.1~mt2",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "1:140.10.0+build1-0ubuntu0.20.04.1~mt2",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-04-23T17:27:32"
+      },
+      {
+        "version": "1:140.10.0+build1-0ubuntu0.25.10.1~mt2",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-04-26T17:38:18"
+      },
+      {
+        "version": "1:140.10.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-04-29T12:46:41"
+      },
+      {
+        "version": "1:140.10.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-04-29T12:46:41"
+      },
+      {
+        "version": "1:140.10.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-04-29T12:46:41"
+      },
+      {
+        "version": "1:140.10.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-04-29T12:46:41"
+      },
+      {
+        "version": "1:140.11.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "1:140.11.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "1:140.11.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "1:140.11.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-05-19T13:32:55"
+      },
+      {
+        "version": "1:140.11.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-07T18:36:36"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-06-17T13:12:50"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Superseded",
+        "published": "2026-06-17T14:41:08"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-06-17T16:19:22"
+      },
+      {
+        "version": "1:140.12.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "questing",
+        "status": "Deleted",
+        "published": "2026-07-01T15:28:15"
+      },
+      {
+        "version": "1:140.12.1+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-01T15:28:15"
+      },
+      {
+        "version": "1:140.12.1+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-01T15:28:15"
+      },
+      {
+        "version": "1:140.12.1+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-07-01T15:28:15"
+      },
+      {
+        "version": "1:140.12.1+build1-0ubuntu0.25.10.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-07-15T15:45:34"
+      },
+      {
+        "version": "1:140.13.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "1:140.13.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "1:140.13.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-07-31T07:27:40"
+      },
+      {
+        "version": "1:140.13.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-08-02T17:37:20"
+      },
+      {
+        "version": "1:140.15.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-01T18:23:52"
+      },
+      {
+        "version": "1:140.15.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-01T18:23:52"
+      },
+      {
+        "version": "1:140.15.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-09-01T18:23:52"
+      },
+      {
+        "version": "1:140.15.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-09-02T11:38:14"
+      },
+      {
+        "version": "1:140.16.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Superseded",
+        "published": "2026-09-16T14:07:37"
+      },
+      {
+        "version": "1:140.16.0+build1-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Superseded",
+        "published": "2026-09-16T14:07:37"
+      },
+      {
+        "version": "1:140.16.0+build1-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Superseded",
+        "published": "2026-09-16T14:07:37"
+      },
+      {
+        "version": "1:140.16.0+build1-0ubuntu0.24.04.1~mt1",
+        "series": "resolute",
+        "status": "Superseded",
+        "published": "2026-10-11T16:02:03"
+      },
+      {
+        "version": "1:140.17.0+build3-0ubuntu0.24.04.1~mt1",
+        "series": "noble",
+        "status": "Published",
+        "published": "2026-10-19T12:14:43"
+      },
+      {
+        "version": "1:140.17.0+build3-0ubuntu0.22.04.1~mt1",
+        "series": "jammy",
+        "status": "Published",
+        "published": "2026-10-19T12:14:43"
+      },
+      {
+        "version": "1:140.17.0+build3-0ubuntu0.20.04.1~mt1",
+        "series": "focal",
+        "status": "Published",
+        "published": "2026-10-19T12:14:43"
+      },
+      {
+        "version": "1:140.17.0+build3-0ubuntu0.24.04.1~mt1",
+        "series": "resolute",
+        "status": "Published",
+        "published": "2026-10-21T09:49:21"
+      },
+      {
+        "version": "1:140.17.0+build3-0ubuntu0.24.04.1~mt1",
+        "series": "stonking",
+        "status": "Published",
+        "published": "2026-11-03T12:50:13"
+      },
+      {
+        "version": "1:140.12.0+build1-0ubuntu0.25.10.1~mt1",
+        "series": "resolute",
+        "status": "Deleted",
+        "published": "None"
+      }
+    ]
+  },
+  "conclusion": "Firefox and Thunderbird 160.0 builds are behind upstream security releases. A Firefox deb base for 161.0.1 is already published by ppa:mozillateam/ppa; no Thunderbird 161.0 deb base is published there for resolute. No rebase has been started.",
+  "securityAdvisories": {
+    "mfsa2026-130": {
+      "id": "MFSA 2026-130",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-130/",
+      "title": "Security Vulnerabilities fixed in Firefox 160.0.1",
+      "announced": "November 17, 2026",
+      "overallImpact": "high",
+      "fixedIn": [
+        "Firefox 160.0.1"
+      ],
+      "cves": 2
+    },
+    "mfsa2026-131": {
+      "id": "MFSA 2026-131",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/",
+      "title": "Security Vulnerabilities fixed in Firefox 161",
+      "announced": "November 24, 2026",
+      "overallImpact": "high",
+      "fixedIn": [
+        "Firefox 161"
+      ],
+      "cves": 110
+    },
+    "mfsa2026-134": {
+      "id": "MFSA 2026-134",
+      "url": "https://www.mozilla.org/en-US/security/advisories/mfsa2026-134/",
+      "title": "Security Vulnerabilities fixed in Thunderbird 161",
+      "announced": "November 24, 2026",
+      "overallImpact": "critical",
+      "fixedIn": [
+        "Thunderbird 161"
+      ],
+      "cves": 116
+    }
+  }
+}

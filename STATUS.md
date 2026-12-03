@@ -1,4 +1,4 @@
-# K3 Firefox / Thunderbird status — 2026-11-24
+# K3 Firefox / Thunderbird status — 2026-12-03
 
 ## Validated local candidate
 
@@ -161,7 +161,7 @@ requirement, so later builds resolve even without the external archive.
   SHA-256 are unchanged. The build-host/source-tag manifest retains the
   original Debian filename.
 
-### Launchpad — MPP and FFmpeg published; Firefox still building
+### Launchpad — MPP, FFmpeg and Firefox published
 
 Source uploads were signed with the newly registered key
 `C4C81FA09FBEFA879F6E21A3444C383074940157`; Launchpad's API lists that
@@ -169,14 +169,14 @@ fingerprint for `~mymathersname-gmail`. Every new MPP `.dsc`, `.buildinfo`, and
 `.changes` signature was verified locally before `dput`. FTP success is not
 treated as publication.
 
-Latest independently fetched state at `2026-11-24T13:15Z`:
+Latest independently fetched state at `2026-12-03T13:55Z`:
 
 | Source | Source/build evidence | Current state |
 |---|---|---|
 | MPP k3.8 | sourcepub `18971839`; build `33997821` | superseded by k3.9; no longer in the live riscv64 index |
 | MPP k3.9 | sourcepub `18975916`; build `34004509`; binarypub `254124874` | source and riscv64 binary Published (binary at `2026-11-23T13:11:02Z`) |
 | FFmpeg k3.2 | sourcepub `18971840`; build `33997822` | source Published; riscv64 build Successfully built; all 22 riscv64 binaries Published (`2026-11-23T17:19:54Z`) and listed in the live index |
-| Firefox k3.9 | sourcepub `18971844`; build `33997839` | source Published; riscv64 Currently building on `bos03-riscv64-018` since `2026-11-22T16:34:31Z`; no binary publication |
+| Firefox k3.9 | sourcepub `18971844`; build `33997839` | source Published; riscv64 build Successfully built at `2026-11-26T20:06:37Z`; all 98 riscv64 binaries Published (`2026-11-26T22:57:58Z`) and listed in the live index |
 
 Build links:
 <https://launchpad.net/~mymathersname-gmail/+archive/ubuntu/ppa/+build/33997821>,
@@ -185,13 +185,23 @@ Build links:
 and
 <https://launchpad.net/~mymathersname-gmail/+archive/ubuntu/ppa/+build/33997839>.
 
-A direct read of the live riscv64 `Packages.gz` at `2026-11-24T13:15Z` lists
+A direct read of the live riscv64 `Packages.gz` at `2026-12-03T13:55Z` lists
 MPP k3.9 with firmware in `Recommends` and no hard firmware dependency in
-`Depends`, plus all 22 FFmpeg k3.2 riscv64 packages. `ffmpeg-doc`
-(architecture `all`) is also published for the archive's other architectures;
-no non-riscv64 FFmpeg library is claimed. No Firefox PPA binary is published.
-Firefox build `33997839` remains an active build record; obsolete Firefox
-build records are not evidence for this release.
+`Depends`, all 22 FFmpeg k3.2 riscv64 packages, and the Firefox k3.9 packages
+(`firefox`, `firefox-dbg`, `firefox-dev`, `firefox-geckodriver`, and 94
+language packs). `ffmpeg-doc` (architecture `all`) is also published for the
+archive's other architectures; no non-riscv64 FFmpeg library is claimed.
+
+Firefox build `33997839` was dispatched at `2026-11-22T16:34:31Z` and finished
+99 h 32 min later. Its `firefox` package depends on `mpp (>= 0.1.15+k3.8)` and
+`libavcodec62 (>= 7:8.0.1-3ubuntu2bb1k3.2)`. Evidence:
+`artifacts/validation/firefox-k39-ppa-publication-state.json`. Obsolete
+Firefox build records are not evidence for this release.
+
+Browser-level hardware evidence for the Launchpad-built Firefox binary has not
+been recorded yet: the browser evidence above was produced with the
+identically versioned local build (the GitHub release asset). The
+Launchpad-built FFmpeg libraries were tested separately, as described below.
 
 ### PPA-published FFmpeg binaries pass the hardware regression
 
@@ -223,6 +233,32 @@ FFmpeg k3.3 (only the MPP floor raised to k3.9) was built and validated
 locally but deliberately not uploaded: it would supersede a Published,
 validated k3.2 with no functional change. Its record is
 `ffmpeg-k33-local-only-validation.json`.
+
+### Upstream status on 2026-12-03 — not yet incorporated
+
+The k3.9 release contains Firefox 160.0 and the k3.1 asset contains Thunderbird
+160.0. Upstream has since published security releases that this project has
+not rebuilt:
+
+| Product | Released here | Current upstream | Security advisories since then |
+|---|---|---|---|
+| Firefox | `160.0` (k3.9) | `161.0.1` (ESR `153.8.0esr`) | MFSA 2026-130 (Firefox 160.0.1, 2026-11-17, high) and MFSA 2026-131 (Firefox 161, 2026-11-24, high) |
+| Thunderbird | `160.0` (k3.1) | `161.0` (ESR `153.8.0esr`) | MFSA 2026-134 (Thunderbird 161, 2026-11-24, critical) |
+
+Mozilla lists `NEXT_RELEASE_DATE` as `2026-12-04`. Ubuntu 26.04 `resolute`
+publishes Firefox and Thunderbird only as snap transitional packages
+(`1:1snap1-...`, `2:1snap1-...`), so a deb rebase needs an external base:
+`ppa:mozillateam/ppa` currently publishes
+`firefox 161.0.1+build1-0ubuntu0.26.04.1~mt1` for `resolute` (2026-12-01),
+while its newest Thunderbird deb for `resolute` is `1:140.17.0`, which is
+older than the Thunderbird shipped here. Sources:
+<https://product-details.mozilla.org/1.0/firefox_versions.json>,
+<https://product-details.mozilla.org/1.0/thunderbird_versions.json>,
+<https://www.mozilla.org/en-US/security/advisories/mfsa2026-130/>,
+<https://www.mozilla.org/en-US/security/advisories/mfsa2026-131/>, and
+<https://www.mozilla.org/en-US/security/advisories/mfsa2026-134/>. Evidence:
+`artifacts/validation/upstream-and-base-versions-20261203.json`. No rebase has
+been started.
 
 ## Security and scope
 

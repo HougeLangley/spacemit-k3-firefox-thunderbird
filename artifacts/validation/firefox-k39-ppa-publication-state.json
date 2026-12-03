@@ -1,0 +1,929 @@
+{
+  "checkedAt": "2026-12-03T13:54:30.274400+00:00",
+  "buildId": "33997839",
+  "buildUrl": "https://launchpad.net/~mymathersname-gmail/+archive/ubuntu/ppa/+build/33997839",
+  "build": {
+    "buildstate": "Successfully built",
+    "datebuilt": "2026-11-26T20:06:37.943773+00:00",
+    "dateFirstDispatched": "2026-11-22T16:34:31.319994+00:00",
+    "buildLogUrl": "https://launchpad.net/~mymathersname-gmail/+archive/ubuntu/ppa/+build/33997839/+files/buildlog_ubuntu-resolute-riscv64.firefox_160.0+build1-0ubuntu0.26.04.1~mt1k3.9_BUILDING.txt.gz",
+    "builder": "bos03-riscv64-018"
+  },
+  "durationDispatchToBuiltSeconds": 358326,
+  "binaryPublications": {
+    "count": 98,
+    "statuses": {
+      "Published": 98
+    },
+    "architectures": {
+      "riscv64": 98
+    },
+    "publishedAt": [
+      "2026-11-26T22:57:58.918890+00:00"
+    ],
+    "kinds": {
+      "firefox": 1,
+      "firefox-dbg": 1,
+      "firefox-dev": 1,
+      "firefox-geckodriver": 1,
+      "firefox-locale": 94
+    },
+    "records": [
+      {
+        "binary": "firefox",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440390"
+      },
+      {
+        "binary": "firefox-dbg",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440391"
+      },
+      {
+        "binary": "firefox-dev",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440392"
+      },
+      {
+        "binary": "firefox-geckodriver",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440393"
+      },
+      {
+        "binary": "firefox-locale-af",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440394"
+      },
+      {
+        "binary": "firefox-locale-an",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440395"
+      },
+      {
+        "binary": "firefox-locale-ar",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440396"
+      },
+      {
+        "binary": "firefox-locale-as",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440397"
+      },
+      {
+        "binary": "firefox-locale-ast",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440398"
+      },
+      {
+        "binary": "firefox-locale-az",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440399"
+      },
+      {
+        "binary": "firefox-locale-be",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440400"
+      },
+      {
+        "binary": "firefox-locale-bg",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440401"
+      },
+      {
+        "binary": "firefox-locale-bn",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440402"
+      },
+      {
+        "binary": "firefox-locale-br",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440403"
+      },
+      {
+        "binary": "firefox-locale-bs",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440404"
+      },
+      {
+        "binary": "firefox-locale-ca",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440405"
+      },
+      {
+        "binary": "firefox-locale-cak",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440406"
+      },
+      {
+        "binary": "firefox-locale-cs",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440407"
+      },
+      {
+        "binary": "firefox-locale-csb",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440408"
+      },
+      {
+        "binary": "firefox-locale-cy",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440409"
+      },
+      {
+        "binary": "firefox-locale-da",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440410"
+      },
+      {
+        "binary": "firefox-locale-de",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440411"
+      },
+      {
+        "binary": "firefox-locale-el",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440412"
+      },
+      {
+        "binary": "firefox-locale-en",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440413"
+      },
+      {
+        "binary": "firefox-locale-eo",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440414"
+      },
+      {
+        "binary": "firefox-locale-es",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440415"
+      },
+      {
+        "binary": "firefox-locale-et",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440416"
+      },
+      {
+        "binary": "firefox-locale-eu",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440417"
+      },
+      {
+        "binary": "firefox-locale-fa",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440418"
+      },
+      {
+        "binary": "firefox-locale-fi",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440419"
+      },
+      {
+        "binary": "firefox-locale-fr",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440420"
+      },
+      {
+        "binary": "firefox-locale-fy",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440421"
+      },
+      {
+        "binary": "firefox-locale-ga",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440422"
+      },
+      {
+        "binary": "firefox-locale-gd",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440423"
+      },
+      {
+        "binary": "firefox-locale-gl",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440424"
+      },
+      {
+        "binary": "firefox-locale-gn",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440425"
+      },
+      {
+        "binary": "firefox-locale-gu",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440426"
+      },
+      {
+        "binary": "firefox-locale-he",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440427"
+      },
+      {
+        "binary": "firefox-locale-hi",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440428"
+      },
+      {
+        "binary": "firefox-locale-hr",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440429"
+      },
+      {
+        "binary": "firefox-locale-hsb",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440430"
+      },
+      {
+        "binary": "firefox-locale-hu",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440431"
+      },
+      {
+        "binary": "firefox-locale-hy",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440432"
+      },
+      {
+        "binary": "firefox-locale-ia",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440433"
+      },
+      {
+        "binary": "firefox-locale-id",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440434"
+      },
+      {
+        "binary": "firefox-locale-is",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440435"
+      },
+      {
+        "binary": "firefox-locale-it",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440436"
+      },
+      {
+        "binary": "firefox-locale-ja",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440437"
+      },
+      {
+        "binary": "firefox-locale-ka",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440438"
+      },
+      {
+        "binary": "firefox-locale-kab",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440439"
+      },
+      {
+        "binary": "firefox-locale-kk",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440440"
+      },
+      {
+        "binary": "firefox-locale-km",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440441"
+      },
+      {
+        "binary": "firefox-locale-kn",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440442"
+      },
+      {
+        "binary": "firefox-locale-ko",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440443"
+      },
+      {
+        "binary": "firefox-locale-ku",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440444"
+      },
+      {
+        "binary": "firefox-locale-lg",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440445"
+      },
+      {
+        "binary": "firefox-locale-lt",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440446"
+      },
+      {
+        "binary": "firefox-locale-lv",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440447"
+      },
+      {
+        "binary": "firefox-locale-mai",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440448"
+      },
+      {
+        "binary": "firefox-locale-mk",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440449"
+      },
+      {
+        "binary": "firefox-locale-ml",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440450"
+      },
+      {
+        "binary": "firefox-locale-mn",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440451"
+      },
+      {
+        "binary": "firefox-locale-mr",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440452"
+      },
+      {
+        "binary": "firefox-locale-ms",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440453"
+      },
+      {
+        "binary": "firefox-locale-my",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440454"
+      },
+      {
+        "binary": "firefox-locale-nb",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440455"
+      },
+      {
+        "binary": "firefox-locale-ne",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440456"
+      },
+      {
+        "binary": "firefox-locale-nl",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440457"
+      },
+      {
+        "binary": "firefox-locale-nn",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440458"
+      },
+      {
+        "binary": "firefox-locale-nso",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440459"
+      },
+      {
+        "binary": "firefox-locale-oc",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440460"
+      },
+      {
+        "binary": "firefox-locale-or",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440461"
+      },
+      {
+        "binary": "firefox-locale-pa",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440462"
+      },
+      {
+        "binary": "firefox-locale-pl",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440463"
+      },
+      {
+        "binary": "firefox-locale-pt",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440464"
+      },
+      {
+        "binary": "firefox-locale-ro",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440465"
+      },
+      {
+        "binary": "firefox-locale-ru",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440466"
+      },
+      {
+        "binary": "firefox-locale-si",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440467"
+      },
+      {
+        "binary": "firefox-locale-sk",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440468"
+      },
+      {
+        "binary": "firefox-locale-sl",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440469"
+      },
+      {
+        "binary": "firefox-locale-sq",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440470"
+      },
+      {
+        "binary": "firefox-locale-sr",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440471"
+      },
+      {
+        "binary": "firefox-locale-sv",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440472"
+      },
+      {
+        "binary": "firefox-locale-sw",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440473"
+      },
+      {
+        "binary": "firefox-locale-szl",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440474"
+      },
+      {
+        "binary": "firefox-locale-ta",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440475"
+      },
+      {
+        "binary": "firefox-locale-te",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440476"
+      },
+      {
+        "binary": "firefox-locale-tg",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440477"
+      },
+      {
+        "binary": "firefox-locale-th",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440478"
+      },
+      {
+        "binary": "firefox-locale-tr",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440479"
+      },
+      {
+        "binary": "firefox-locale-uk",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440480"
+      },
+      {
+        "binary": "firefox-locale-ur",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440481"
+      },
+      {
+        "binary": "firefox-locale-uz",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440482"
+      },
+      {
+        "binary": "firefox-locale-vi",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440483"
+      },
+      {
+        "binary": "firefox-locale-xh",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440484"
+      },
+      {
+        "binary": "firefox-locale-zh-hans",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440485"
+      },
+      {
+        "binary": "firefox-locale-zh-hant",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440486"
+      },
+      {
+        "binary": "firefox-locale-zu",
+        "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+        "arch": "riscv64",
+        "status": "Published",
+        "published": "2026-11-26T22:57:58.918890+00:00",
+        "build": "33997839",
+        "pubId": "254440487"
+      }
+    ]
+  },
+  "liveRiscv64Index": {
+    "firefoxVersionEntries": 98,
+    "firefoxPackage": {
+      "version": "160.0+build1-0ubuntu0.26.04.1~mt1k3.9",
+      "filename": "pool/main/f/firefox/firefox_160.0+build1-0ubuntu0.26.04.1~mt1k3.9_riscv64.deb",
+      "sha256": "bed7c168626df09f99a92faa4290af00e22348f084a613c048571e96016d2f51",
+      "depends": "lsb-release, mpp (>= 0.1.15+k3.8), libavcodec62 (>= 7:8.0.1-3ubuntu2bb1k3.2), libatk1.0-0t64 (>= 1.12.4), libc6 (>= 2.42), libcairo-gobject2 (>= 1.10.0), libcairo2 (>= 1.10.0), libdbus-1-3 (>= 1.10), libffi8 (>= 3.4), libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.10.1), libgcc-s1 (>= 4.5), libgdk-pixbuf-2.0-0 (>= 2.22.0), libglib2.0-0t64 (>= 2.78.0), libgtk-3-0t64 (>= 3.14), libharfbuzz0b (>= 0.6.0), libpango-1.0-0 (>= 1.14.0), libpangocairo-1.0-0 (>= 1.14.0), libstdc++6 (>= 13), libx11-6, libx11-xcb1, libxcb-shm0, libxcb1, libxcomposite1 (>= 1:0.4.6), libxcursor1 (>> 1.1.2), libxdamage1 (>= 1:1.1), libxext6, libxfixes3 (>= 1:5.0), libxi6, libxrandr2 (>= 2:1.4.0), libxrender1 (>= 1:0.9.12), zlib1g (>= 1:1.1.4)"
+    }
+  },
+  "notes": [
+    "All 98 publication records belong to build 33997839 and are Published.",
+    "Browser-level hardware evidence for this Launchpad-built Firefox binary is not yet recorded; the browser evidence in this repository was produced with the identically versioned local build (GitHub release asset)."
+  ]
+}
